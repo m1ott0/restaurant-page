@@ -4,7 +4,7 @@ A dynamic Restaurant website with a brand inspired by the traditional brazilian 
 
 ## 🌐 Preview
 
-**Live Demo:** [View Project](https://m1ott0.github.io/the_odin_project/projects/restaurant-page/)
+**Live Demo:** [View Project](https://m1ott0.github.io/Restaurant-Page//)
 
 https://github.com/user-attachments/assets/1bc8a83a-52cf-44a5-80af-eb6372a6cb8a
 
